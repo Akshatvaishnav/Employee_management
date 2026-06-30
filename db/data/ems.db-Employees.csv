@@ -1,0 +1,6 @@
+    ID,EmployeeNo,FirstName,LastName,Email,Phone,JoiningDate,Salary,Status,Department_ID
+1,EMP001,Alice,Smith,alice.smith@company.com,555-0101,2024-03-15,75000,Active,DEPT001
+2,EMP002,Diana,Prince,diana.prince@company.com,555-0102,2025-01-10,85000,Active,DEPT004
+3,EMP003,Bob,Jones,bob.jones@company.com,555-0103,2023-06-21,90000,Active,DEPT002
+4,EMP004,Evan,Wright,evan.wright@company.com,555-0104,2026-02-01,65000,Active,DEPT002
+5,EMP005,Charlie,Brown,charlie.brown@company.com,555-0105,2024-11-12,70000,On Leave,DEPT003

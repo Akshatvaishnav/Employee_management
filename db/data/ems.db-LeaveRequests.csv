@@ -1,0 +1,6 @@
+ID,Employee_ID,FromDate,ToDate,Reason,Status
+1,EMP001,2026-07-10,2026-07-15,Summer vacation,Approved
+2,EMP003,2026-08-01,2026-08-03,Medical checkup,Rejected
+3,EMP002,2026-08-12,2026-08-12,Personal urgent matter,Pending
+4,EMP005,2026-09-01,2026-11-30,Maternity leave,Approved
+5,EMP001,2026-06-25,2026-06-26,Flu,Approved
