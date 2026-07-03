@@ -8,49 +8,51 @@ using {
 
 entity Departments : cuid, managed {
 
+    DepartmentID   : String(10);
+
     DepartmentName : String(100);
 
-    Loaction : String(100);
+    Location       : String(100);
 
-    ManagerName : String(100);
-    
-    Employees : Association to many Employees
-                    on Employees.Department = $self;
+    ManagerName    : String(100);
+
+    Employees      : Association to many Employees
+                         on Employees.Department = $self;
 }
 
 entity Employees : cuid, managed {
 
-    EmployeeNo : String(10);
+    EmployeeNo    : String(10);
 
-    FirstName : String(50);
-    
-    LastName : String(50);
+    FirstName     : String(50);
 
-    Email : String(100);
+    LastName      : String(50);
 
-    Phone : String(20);
+    Email         : String(100);
 
-    JoiningDate : Date;
+    Phone         : String(20);
 
-    Salary : Decimal(15,2);
+    JoiningDate   : Date;
 
-    Status : String(20) default 'Active';
+    Salary        : Decimal(15, 2);
 
-    Department : Association to Departments;
-    
+    Status        : String(20) default 'Active';
+
+    Department    : Association to Departments;
+
     LeaveRequests : Composition of many LeaveRequests
-                    on LeaveRequests.Employee = $self;
+                        on LeaveRequests.Employee = $self;
 }
 
-entity LeaveRequests : cuid, managed{
+entity LeaveRequests : cuid, managed {
 
     Employee : Association to Employees;
 
     FromDate : Date;
 
-    ToDate : Date;
+    ToDate   : Date;
 
-    Reason : String(500);
+    Reason   : String(500);
 
-    Status : String(20) default 'Pending';
+    Status   : String(20) default 'Pending';
 }

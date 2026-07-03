@@ -1,4 +1,4 @@
-    ID,EmployeeNo,FirstName,LastName,Email,Phone,JoiningDate,Salary,Status,Department_ID
+ID,EmployeeNo,FirstName,LastName,Email,Phone,JoiningDate,Salary,Status,Department_ID
 1,EMP001,Alice,Smith,alice.smith@company.com,555-0101,2024-03-15,75000,Active,DEPT001
 2,EMP002,Diana,Prince,diana.prince@company.com,555-0102,2025-01-10,85000,Active,DEPT004
 3,EMP003,Bob,Jones,bob.jones@company.com,555-0103,2023-06-21,90000,Active,DEPT002

@@ -9,5 +9,11 @@ service EmployeeService {
         as projection on db.Employees;
 
     entity LeaveRequests
-        as projection on db.LeaveRequests;
+        as projection on db.LeaveRequests
+        actions {
+            action approve();
+            action reject(reason: String);
+            action cancel();
+        };
+        function getEmployeeCount() returns Integer;
 }
